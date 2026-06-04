@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ceyloncake.lk</title>
+  <link rel="stylesheet" href="index.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">
+      <img id="logo_image" src="Ceylon Cake Logo\No background logo\3 On white or any color.png" alt="Ceylon Cake Logo"/>
+    </div>
+    <div class="nav-lang"></div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#products" class="nav-link">Products</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#classes" class="nav-link">Classes</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <!-- Hamburger button (visible on mobile/tablet) -->
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ── MOBILE NAV DRAWER ── -->
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <a href="#hero"     class="mobile-nav-link">Home</a>
+    <a href="#products" class="mobile-nav-link">Products</a>
+    <a href="#gallery"  class="mobile-nav-link">Gallery</a>
+    <a href="#about"    class="mobile-nav-link">About</a>
+    <a href="#classes"  class="mobile-nav-link">Classes</a>
+    <a href="#contact"  class="mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-blob"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Cake<br/>Your Day</h1>
+      <p class="hero-sub">For our desserts we always use only the natural ingredients. Our production is 100% handmade.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn-primary nav-link">Find your dessert</a>
+        <div class="hero-socials">
+          <a href="" class="social-icon" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1CCxnqFqYq/" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-pagination"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-circle"></div>
+      <img
+        src="cake\wedding structure 1.jpeg"
+        alt="Signature berry cake"
+        class="hero-cake-img"
+      />
+    </div>
+  </section>
+
+  <!-- ── PRODUCTS SECTION ── -->
+  <section class="products-section" id="products">
+    <h2 class="section-title">Products</h2>
+    <p class="section-sub">Here you can see different categories for any occasions. Click on the right category to find your dessert.</p>
+
+    <div class="product-grid">
+      <div class="product-card card-pink active-card">
+        <img src="cake\tulip.jpeg" alt="Sugar Flowers"/>
+        <span>Sugar Flowers</span>
+      </div>
+      <div class="product-card card-yellow">
+        <img src="cake/Structure/107.JPG" alt="Wedding Cakes"/>
+        <span>Wedding cakes</span>
+      </div>
+      <div class="product-card card-mint">
+        <img src="cake\Structure\170.JPG" alt="For Children"/>
+        <span>For children</span>
+      </div>
+      <div class="product-card card-mint">
+        <img src="cake\Structure\vine.PNG" alt="For Men"/>
+        <span>For men</span>
+      </div>
+      <div class="product-card card-yellow">
+        <img src="cake\134.JPG" alt="For Women"/>
+        <span>For women</span>
+      </div>
+      <div class="product-card card-pink-light">
+        <img src="cake/toppers/2023_08_22_14_47_IMG_2903.JPG" alt="Toppers"/>
+        <span>Toppers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CAKE IMAGE GALLERY ── -->
+  <section class="gallery-section" id="gallery">
+    <h2 class="section-title">Our Gallery</h2>
+    <p class="section-sub">A glimpse of the love baked into every creation.</p>
+    <div class="gallery-grid">
+      <div class="gallery-item tall">
+        <img src="cake/b'day cake 1.jpeg" alt="Cake 1"/>
+        <div class="gallery-overlay"><span>Berry Bliss</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="cake\b'day cake 2.jpeg" alt="Cake 2"/>
+        <div class="gallery-overlay"><span>Wedding Dream</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=400&q=80" alt="Cake 3"/>
+        <div class="gallery-overlay"><span>Chocolate Heaven</span></div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=600&q=80" alt="Cake 4"/>
+        <div class="gallery-overlay"><span>Pastel Dreams</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="cake\b'day cake 3.jpeg" alt="Cake 5"/>
+        <div class="gallery-overlay"><span>Floral Delight</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?w=400&q=80" alt="Cake 6"/>
+        <div class="gallery-overlay"><span>Rose Garden</span></div>
+      </div>
+      <div class="gallery-item tall">
+        <img src="cake\b'day cake 6.jpeg" alt="Cake 7"/>
+        <div class="gallery-overlay"><span>Cupcake Joy</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?w=400&q=80" alt="Cake 8"/>
+        <div class="gallery-overlay"><span>Golden Hour</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT SECTION ── -->
+  <section class="about-section" id="about">
+    <div class="about-image-wrap">
+      <div class="about-blob"></div>
+      <img
+        src="cake/2023_01_05_16_00_IMG_4276.JPG"
+        alt="Baker"
+        class="about-img"
+      />
+    </div>
+    <div class="about-content">
+      <h2 class="section-title">About <em>us</em></h2>
+      <p>Ceylon Cake by G.S.L Wijerathna</p>
+      <p>G.S.L WIJERATHNA</p>
+      <p>(Master, Wilton 1,2,3 USA, H.N.D Dip)</p>
+      <p>Cake Designer &amp; Sugar Flower Artist</p>
+      <p>Cakes by Ceylon Cake is a premier cake studio located in Kurunegala, Sri Lanka. Beautifully established by Mrs. Sanduni Lakshika Wijerathna as a homemade bakery back in the year 2020, we specialize in providing premium, customized cake designs and cookie bakery items tailored specifically to the unique requests of our valuable customers.
+Our Academy &amp; Cake Classes (Since 2024) Expanding our passion for baking into education, we proudly launched our professional Cake Classes in 2024. Since then, we have been successfully conducting comprehensive baking and decorating academies, empowering hundreds of aspiring bakers and cake enthusiasts with hands-on training.</p>
+
+      <div class="made-with">
+        <h3>Made with <em class="accent">love</em></h3>
+        <p>Our production is 100% handmade. For our desserts we always use only the natural ingredients. It is very important for us to impress with not just the look of a dessert but also with quality.</p>
+        <p>It also explains why we bake naked cakes. These cakes, easily recognised by their exposed layers and minimal garnishes, where we want to show off the cake and filling.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CLASSES SECTION ── -->
+  <section class="classes-section" id="classes">
+
+    <div class="classes-header">
+      <span class="classes-badge">Since 2024</span>
+      <h2 class="section-title">Cake <em>Classes</em></h2>
+      <p class="section-sub">Become a professional cake designer. Join our master course and learn from Sri Lanka's finest.</p>
+    </div>
+
+    <div class="classes-grid">
+
+      <div class="classes-imgs">
+        <div class="classes-img-blob"></div>
+        <img src="cake\class\2023_08_22_10_07_IMG_2667.JPG" alt="Cake class in session" class="cls-img cls-img-top"/>
+        <img src="cake\class\2023_08_22_10_10_IMG_2674.JPG" alt="Students decorating cakes" class="cls-img cls-img-bottom"/>
+      </div>
+
+      <div class="classes-details">
+
+        <div class="cls-meta-grid">
+          <div class="cls-meta-card">
+            <span class="cls-meta-icon">&#128197;</span>
+            <span class="cls-meta-label">Start Date</span>
+            <span class="cls-meta-value">06 June 2026</span>
+          </div>
+          <div class="cls-meta-card">
+            <span class="cls-meta-icon">&#9201;</span>
+            <span class="cls-meta-label">Duration</span>
+            <span class="cls-meta-value">8 Days</span>
+          </div>
+          <div class="cls-meta-card">
+            <span class="cls-meta-icon">&#128345;</span>
+            <span class="cls-meta-label">Time</span>
+            <span class="cls-meta-value">9 AM &ndash; 4 PM</span>
+          </div>
+          <div class="cls-meta-card">
+            <span class="cls-meta-icon">&#128205;</span>
+            <span class="cls-meta-label">Location</span>
+            <span class="cls-meta-value">Kurunegala</span>
+          </div>
+        </div>
+
+        <div class="cls-fee-block">
+          <div class="cls-fee-main">
+            <span class="cls-fee-label">Course Fee</span>
+            <span class="cls-fee-amount">Rs. 32,000<span class="cls-fee-note">/= &mdash; installments available</span></span>
+          </div>
+          <div class="cls-fee-reserve">
+            Reserve your seat with just <strong>Rs. 2,000/=</strong>
+          </div>
+        </div>
+
+        <div class="cls-curriculum">
+          <h4 class="cls-curriculum-title">&#127874; What You'll Learn</h4>
+          <div class="cls-tags">
+            <span>Butter Cake</span><span>Marble Cake</span><span>Chocolate Cake</span>
+            <span>Coffee Cake</span><span>Orange Cake</span><span>Date Cake</span>
+            <span>Fondant Icing</span><span>Royal Icing</span><span>Chocolate Ganache</span>
+            <span>Airbrush Painting</span><span>Cake Layering</span><span>Piping Practices</span>
+            <span>3D Animal Toppers</span><span>Palette Knife Art</span><span>Wedding Cake Structure</span>
+            <span>Cupcake Decorating</span><span>Price Determination</span><span>&amp; Much More!</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn-primary cls-cta nav-link">Reserve My Seat</a>
+
+      </div>
+    </div>
+  </section>
+
+
+    <!-- ── FOOTER ── -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-logo">Cake Your Day</div>
+      <p class="footer-tagline">Natural ingredients. 100% handmade. Made with love.</p>
+      <div class="footer-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Cake Your Day. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ── SCRIPTS ── -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const navbar    = document.getElementById('navbar');
+      const hamburger = document.getElementById('hamburger');
+      const mobileNav = document.getElementById('mobileNav');
+      const EXTRA_GAP = 0;
+
+      /* ── Hamburger toggle ── */
+      hamburger.addEventListener('click', () => {
+        const isOpen = mobileNav.classList.toggle('open');
+        hamburger.classList.toggle('open', isOpen);
+        hamburger.setAttribute('aria-expanded', isOpen);
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+      });
+
+      /* ── Close mobile nav on link click ── */
+      mobileNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileNav.classList.remove('open');
+          hamburger.classList.remove('open');
+          hamburger.setAttribute('aria-expanded', 'false');
+          document.body.style.overflow = '';
+        });
+      });
+
+      /* ── Close on backdrop tap ── */
+      mobileNav.addEventListener('click', (e) => {
+        if (e.target === mobileNav) {
+          mobileNav.classList.remove('open');
+          hamburger.classList.remove('open');
+          hamburger.setAttribute('aria-expanded', 'false');
+          document.body.style.overflow = '';
+        }
+      });
+
+      /* ── Smooth scroll with navbar offset ── */
+      function scrollToSection(href) {
+        const target = document.querySelector(href);
+        if (!target) return;
+        const navHeight = navbar.getBoundingClientRect().height;
+        const targetTop = target.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: targetTop - navHeight - EXTRA_GAP, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('a.nav-link, a.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href || !href.startsWith('#')) return;
+          e.preventDefault();
+          scrollToSection(href);
+
+          document.querySelectorAll('.nav-links .nav-link').forEach(l => l.classList.remove('active-link'));
+          const navMatch = document.querySelector(`.nav-links a[href="${href}"]`);
+          if (navMatch) navMatch.classList.add('active-link');
+        });
+      });
+
+      /* ── Highlight nav link on scroll ── */
+      const sections = document.querySelectorAll('section[id], footer[id]');
+      const navLinks  = document.querySelectorAll('.nav-links .nav-link');
+
+      window.addEventListener('scroll', () => {
+        const navHeight = navbar.getBoundingClientRect().height + EXTRA_GAP;
+        let current = '';
+        sections.forEach(section => {
+          if (window.scrollY >= section.offsetTop - navHeight - 10) {
+            current = '#' + section.getAttribute('id');
+          }
+        });
+        navLinks.forEach(link => {
+          link.classList.remove('active-link');
+          if (link.getAttribute('href') === current) link.classList.add('active-link');
+        });
+      }, { passive: true });
+    });
+  </script>
+
+</body>
+</html>
